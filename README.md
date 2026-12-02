@@ -1,4 +1,6 @@
-# 🚗 DriveHz
+<h1 align="center">
+  <img src="assets/drivehz-logo.png" width="480" alt="DriveHz">
+</h1>
 
 **More Camera Frames, Better Driving? Within-Scene Information Scaling in Autonomous Driving**
 
