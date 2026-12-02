@@ -7,7 +7,7 @@ Yumao Liu<sup>1,∗</sup>, Rui Qian<sup>2,∗</sup>, Qiang Huang<sup>2</sup>, Ji
 <sup>1</sup> The Hong Kong University of Science and Technology (Guangzhou) · <sup>2</sup> Fudan University<br>
 <sup>∗</sup> Equal contribution · <sup>✉</sup> Corresponding author: [Ke Ma](mailto:kema@hkust-gz.edu.cn)
 
-[📄 arXiv](https://arxiv.org/abs/2605.10388v2) · [📕 Paper PDF](https://arxiv.org/pdf/2605.10388v2) · [🤗 Hugging Face checkpoints](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints)
+[![arXiv 2605.10388v2](https://img.shields.io/badge/arXiv-2605.10388v2-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.10388v2) [![Paper PDF](https://img.shields.io/badge/Paper-PDF-455A64?style=flat-square)](https://arxiv.org/pdf/2605.10388v2) [![Hugging Face checkpoints](https://img.shields.io/badge/Hugging%20Face-Checkpoints-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints)
 
 **🛠️ Code coming soon.**
 
