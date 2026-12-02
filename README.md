@@ -1,19 +1,19 @@
 <h1 align="center">
-  <img src="assets/drivehz-logo.png" width="480" alt="DriveHz">
+  <img src="assets/drivehz-logo.png" width="400" alt="DriveHz">
 </h1>
 
 **More Camera Frames, Better Driving? Within-Scene Information Scaling in Autonomous Driving**
+
+[![arXiv 2605.10388v2](https://img.shields.io/badge/arXiv-2605.10388v2-b31b1b.svg?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.10388v2) [![Paper PDF](https://img.shields.io/badge/Paper-PDF-blue.svg)](https://arxiv.org/pdf/2605.10388v2) [![Hugging Face checkpoints](https://img.shields.io/badge/Hugging%20Face-Checkpoints-yellow.svg?logo=huggingface)](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints)
 
 Yumao Liu<sup>1,∗</sup>, Rui Qian<sup>2,∗</sup>, Qiang Huang<sup>2</sup>, Jiahao Wei<sup>2</sup>, Tao Liu<sup>1</sup>, Xiangyu Li<sup>1</sup>, Ke Ma<sup>1,✉</sup>
 
 <sup>1</sup> The Hong Kong University of Science and Technology (Guangzhou) · <sup>2</sup> Fudan University<br>
 <sup>∗</sup> Equal contribution · <sup>✉</sup> Corresponding author: [Ke Ma](mailto:kema@hkust-gz.edu.cn)
 
-[![arXiv 2605.10388v2](https://img.shields.io/badge/arXiv-2605.10388v2-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.10388v2) [![Paper PDF](https://img.shields.io/badge/Paper-PDF-455A64?style=flat-square)](https://arxiv.org/pdf/2605.10388v2) [![Hugging Face checkpoints](https://img.shields.io/badge/Hugging%20Face-Checkpoints-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints)
+**🚧 Code coming soon.**
 
-**🛠️ Code coming soon.**
-
-## 🔍 Overview
+## Overview
 
 DriveHz studies how camera-frame sampling within the same driving scenes affects trajectory prediction. Across the evaluated settings, wider E2EDriver models favor denser sampling, and adding noise shifts the preferred rate lower.
 
@@ -49,7 +49,7 @@ Table 5 of the paper compares 2 Hz and 10 Hz training on NAVTEST, with longer tr
 
 Longer 2 Hz training narrows the EPDMS gap for DriveVLA-W0. AutoVLA retains a larger gain at 10 Hz.
 
-## 📚 Citation
+## Citation
 
 ```bibtex
 @misc{liu2026drivehz,
