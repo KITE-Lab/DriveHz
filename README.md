@@ -1,4 +1,4 @@
-# DriveHz
+# 🚗 DriveHz
 
 **More Camera Frames, Better Driving? Within-Scene Information Scaling in Autonomous Driving**
 
@@ -7,17 +7,17 @@ Yumao Liu<sup>1,∗</sup>, Rui Qian<sup>2,∗</sup>, Qiang Huang<sup>2</sup>, Ji
 <sup>1</sup> The Hong Kong University of Science and Technology (Guangzhou) · <sup>2</sup> Fudan University<br>
 <sup>∗</sup> Equal contribution · <sup>✉</sup> Corresponding author: [Ke Ma](mailto:kema@hkust-gz.edu.cn)
 
-[arXiv](https://arxiv.org/abs/2605.10388v2) · [Paper PDF](https://arxiv.org/pdf/2605.10388v2) · [Hugging Face checkpoints](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints)
+[📄 arXiv](https://arxiv.org/abs/2605.10388v2) · [📕 Paper PDF](https://arxiv.org/pdf/2605.10388v2) · [🤗 Hugging Face checkpoints](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints)
 
-**Code coming soon.**
+**🛠️ Code coming soon.**
 
-## Overview
+## 🔍 Overview
 
 DriveHz studies how camera-frame sampling within the same driving scenes affects trajectory prediction. Across the evaluated settings, wider E2EDriver models favor denser sampling, and adding noise shifts the preferred rate lower.
 
 ![Overview of within-scene information scaling. Sparse sampling can miss driving-relevant information. Denser sampling exposes more of the scene and increases driving-irrelevant exposure. The model predicts that the preferred sampling frequency rises with capacity.](assets/within-scene-information-scaling.png)
 
-## Model checkpoints
+## 🤗 Model checkpoints
 
 The NAVSIM checkpoints are available on Hugging Face. Each link opens the files for that training setting.
 
@@ -28,7 +28,7 @@ The NAVSIM checkpoints are available on Hugging Face. Each link opens the files 
 | DriveJEPA | [2 Hz](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints/tree/main/DriveJEPA/2hz-20epochs-step53200) · [4 Hz](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints/tree/main/DriveJEPA/4hz-20epochs-step92520-best-epdms) · [10 Hz](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints/tree/main/DriveJEPA/10hz-20epochs-step228680) |
 | Original E2EDriver | [2 Hz](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints/tree/main/E2EDriver/2hz-10epochs-step16140) · [8 Hz](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints/tree/main/E2EDriver/8hz-10epochs-step56150-best-epdms) · [10 Hz](https://huggingface.co/MxN0620/NAVSIM-Frequency-Checkpoints/tree/main/E2EDriver/10hz-10epochs-step69480) |
 
-## Results
+## 📊 Results
 
 ### Trajectory error across sampling frequencies
 
@@ -47,7 +47,7 @@ Table 5 of the paper compares 2 Hz and 10 Hz training on NAVTEST, with longer tr
 
 Longer 2 Hz training narrows the EPDMS gap for DriveVLA-W0. AutoVLA retains a larger gain at 10 Hz.
 
-## Citation
+## 📚 Citation
 
 ```bibtex
 @misc{liu2026drivehz,
